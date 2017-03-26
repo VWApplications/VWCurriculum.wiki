@@ -22,19 +22,19 @@
 
 ***
 
-<a name="metodologia" />
+<a name="metodologia"></a>
 ## 1. Metodologia utilizada
 
 Para constante melhoria do projeto, a execução pro projeto foi feito seguindo o [[processo]] SAFe adaptado para aumentar a produtividade e eficiência do mesmo.
 
 Seguimos o SCRUM e XP para o desenvolvimento e gerenciamento do projeto.
 
-<a name="duracao" />
+<a name="duracao"></a>
 ## 2. Duração da sprint
 
 A duração da sprint será de 2 semanas
 
-<a name="gerencia" />
+<a name="gerencia"></a>
 ## 3. Gerenciamento da sprint
 
 O gerenciamento da sprint será feito por quadros kanban, na qual teremos 4 quadros principais, os kanbans se encontra no link Project (kanban de documentação) e Boards (kanban de desenvolvimento) do github:
@@ -50,7 +50,7 @@ Observação: O quadro é gerado pela ferramenta Zenhub. Para poder visualizar o
 * Clique em Add Zenhub to Github
 * Após isso, vá à página inicial do repositório e será possível visualizar tanto as abas Boards quanto Burndown, onde será possível ver, respectivamente, o quadro Kanban e o burndown relativo a cada sprint
 
-<a name="eventos" />
+<a name="eventos"></a>
 ## 4. Eventos
 
 Os eventos disponibizados pelos SCRUM e XP que foi utilizado no projeto:
@@ -58,19 +58,19 @@ Os eventos disponibizados pelos SCRUM e XP que foi utilizado no projeto:
 * **Planejamento da sprint**: Acontece a cada 2 semanas no inicio de cada sprint
 * **Retrospective e Revisão**: Acontece no final de cada sprint
 
-<a name="papeis" />
+<a name="papeis"></a>
 ## 5. Papeis
 
 * **Scrum master**: Responsavel por garantir que os valores scrum sejam aderidos e práticados, as práticas e regras.
 * **Product Owner**: Unica pessoa responsável pelo gerenciamento do Product Backlog e por garantir o valor do trabalho realizado, é o cliente que faz parte do time.
 * **Time**: Transforma o Product Backlog em incrementos de funcionalidades potencialmente entregáveis em cada Sprint
 
-<a name="pareamento" />
+<a name="pareamento"></a>
 ## 6. Pareamento
 
 Como a equipe é composta por uma única pessoa para o desenvolvimento não houve necessidade de fazer pareamento.
 
-<a name="ciclo" />
+<a name="ciclo"></a>
 ## 7. Ciclo de vida ágil
 
 * O modo manutenção é presente desde o início da implementação
@@ -81,7 +81,7 @@ durante o desenvolvimento
 * A vantagens das histórias de usuários e do BDD é criar uma linguagem comum compartilhada entre todos os stakeholders
 * História de usuários deve ser testadas, ser pequenas o suficiente para que possam ser implementadas em uma iteração e deve possuir valor de negócio
 
-<a name="monitorando" />
+<a name="monitorando"></a>
 ## 8. Monitorando o progresso a caminho do objetivo
 
 * **Ponto**: Classificação de cada história de usuário, de acordo com sua complexidade de implementação
@@ -89,7 +89,7 @@ durante o desenvolvimento
 * **Backlog**: É o nome da coleção de histórias que ainda não foram completadas nessa iteração
 * **Burndown**: Mede o progresso da sprint e dá indicativos do processo de trabalho da equipe
 
-<a name="testes" />
+<a name="testes"></a>
 ## 9. Cobertura de código
 
 * Encontrar áreas do código que não tenham sido exercitada pelos testes e realiza-los
