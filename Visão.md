@@ -18,7 +18,7 @@
 
 ***
 
-<a name="introducao" />
+<a name="introducao"></a>
 ## 1. Introdução
 
 Este documento tem como objetivo definir o que é a plataforma VWCurriculum, bem como suas aplicações, funcionalidade e sua arquitetura. Para isso, será feito um detalhamento do projeto, citando as inovações que a plataforma oferece.
