@@ -47,7 +47,7 @@ O documento está organizado de maneira que o leitor consiga extrair o máximo d
 
 * MTV: Model-Template-View (Modelo-Template-Visão, em inglês)
 
-<a name="posicionamento" />
+<a name="posicionamento"></a>
 ## 2. Posicionamento
 
 ### 2.1 Oportunidade de Negócios
@@ -112,7 +112,7 @@ As empresas que ainda exige currículos impressos demonstra a falta de interesse
   </tr>
 </table>
 
-<a name="stakeholdes" />
+<a name="stakeholdes"></a>
 ## 3. Descrição dos Envolvidos e dos Usuários
 
 ### 3.1 Resumo dos Envolvidos
@@ -204,7 +204,7 @@ Pode ser usado tanto em dispositivos moveis como em desktops.
 
 * **Linkedin**: Rede social na qual você consegue disponibilizar vários tipos de informações profissionais, porém além de ser difícil de aprender a usar, o linkdin é bem desorganizado e por ser uma rede social tem excessos de informações que torna o site pouco atrativo, porém é uma excelente plataforma para disponibilizar informações, já que várias empresas já aderiram a essa plataforma, chega a ser um incomodo quando você quer mostrar seu trabalho de forma rápida e ter que ficar entrando em uma rede social para isso, as vezes na entrevista de emprego você só quer dar um clique a assim mostrar seu trabalho algo que o linkdin não disponibiliza.
 
-<a name="produto" />
+<a name="produto"></a>
 ## 4. Visão Geral do Produto
 
 ### 4.1 Perspectiva do produto
@@ -219,7 +219,7 @@ Este sistema tem como objetivo inovar a forma como as empresas obtem informaçõ
 |App Curriculum|O usuário pode atualizar suas informações pessoais e profissionais além de anexar documentos|
 |App Blog|O usuário terá todas as funcionalidades de um blog para divulgar seu trabalho|
 
-<a name="restricoes" />
+<a name="restricoes"></a>
 ## 5. Restrições
 
 ### 5.1 Restrições de implementação
@@ -233,7 +233,7 @@ A proposta do serviço ofertado que é abrangida nesse documento, envolve a util
 
 O sistema deve ter cobertura de testes - mínimo de 90%;
 
-<a name="arquitetura" />
+<a name="arquitetura"></a>
 ## 6. Arquitetura
 
 ### 6.1 Objetivos
