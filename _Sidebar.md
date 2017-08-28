@@ -3,16 +3,21 @@
 * **[[Home]]**
 * **[[Termo de abertura]]**
 * **Planos de gerenciamento**
-    * [[Recursos Humanos]]
-    * [[Comunicação]]
-    * [[Projeto]]
-    * [[Escopo]]
-    * [[Qualidade]]
-    * [[Risco]]
-    * [[Tempo]]
-    * [[Configuração de software]]
-    * [[Aquisição]]
-    * [[Custo]]
+<details> 
+  <summary>Planos de gerenciamento</summary>
+  <ul>
+    <li>[[Recursos Humanos]]</li>
+    <li>[[Comunicação]]</li>
+    <li>[[Projeto]]</li>
+    <li>[[Escopo]]</li>
+    <li>[[Qualidade]]</li>
+    <li>[[Risco]]</li>
+    <li>[[Tempo]]</li>
+    <li>[[Configuração de software]]</li>
+    <li>[[Aquisição]]</li>
+    <li>[[Custo]]</li>
+  </ul>
+</details>
 
 # Documentação VWCurriculum
 ***
