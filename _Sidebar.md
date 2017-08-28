@@ -2,7 +2,6 @@
 ***
 * **[[Home]]**
 * **[[Termo de abertura]]**
-* **Planos de gerenciamento**
 <details> 
   <summary>Planos de gerenciamento</summary>
   <ul>
